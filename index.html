@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cafe 14 — Your favorite university canteen cafe. Fresh coffee, delicious meals, and a cozy vibe right on campus.">
+    <title>Cafe 14 | University Canteen Cafe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ============ NAVBAR ============ -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-icon">☕</span>
+                <span class="logo-text">Cafe <span class="logo-accent">14</span></span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#specials" class="nav-link">Specials</a></li>
+                <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <img src="images/hero_banner.png" alt="Cafe 14 interior" class="hero-bg-img">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content reveal">
+            <span class="hero-badge">☕ Est. on Campus</span>
+            <h1 class="hero-title">Welcome to <br><span class="hero-accent">Cafe 14</span></h1>
+            <p class="hero-subtitle">Your cozy corner on campus — crafted coffee, fresh bites, and the perfect study-break atmosphere.</p>
+            <div class="hero-actions">
+                <a href="#menu" class="btn btn-primary">Explore Menu</a>
+                <a href="#about" class="btn btn-outline">Our Story</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-target="50">0</span><span class="stat-suffix">+</span>
+                    <span class="stat-label">Menu Items</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="5000">0</span><span class="stat-suffix">+</span>
+                    <span class="stat-label">Happy Students</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="4">0</span><span class="stat-suffix">.8★</span>
+                    <span class="stat-label">Average Rating</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll Down</span>
+            <div class="scroll-indicator"></div>
+        </div>
+    </section>
+
+    <!-- ============ MENU ============ -->
+    <section class="section menu-section" id="menu">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Our Menu</span>
+                <h2 class="section-title">Crafted with <span class="text-accent">Love</span></h2>
+                <p class="section-desc">From energizing brews to satisfying meals — there's something for every craving.</p>
+            </div>
+
+            <div class="menu-filters reveal">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="beverages">☕ Beverages</button>
+                <button class="filter-btn" data-filter="snacks">🥐 Snacks</button>
+                <button class="filter-btn" data-filter="meals">🍛 Meals</button>
+                <button class="filter-btn" data-filter="desserts">🍰 Desserts</button>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Beverages -->
+                <div class="menu-card reveal" data-category="beverages">
+                    <div class="card-img-wrap">
+                        <img src="images/coffee_hero.png" alt="Classic Espresso" loading="lazy">
+                        <span class="card-badge">Popular</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3>Classic Espresso</h3>
+                            <span class="card-price">₹60</span>
+                        </div>
+                        <p>Rich, bold single-origin espresso shot — the campus classic.</p>
+                        <div class="card-tags"><span>Hot</span><span>Strong</span></div>
+                    </div>
+                </div>
+
+                <div class="menu-card reveal" data-category="beverages">
+                    <div class="card-img-wrap">
+                        <img src="images/coffee_hero.png" alt="Cafe Latte" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3>Cafe Latte</h3>
+                            <span class="card-price">₹90</span>
+                        </div>
+                        <p>Smooth espresso blended with steamed milk and a hint of foam.</p>
+                        <div class="card-tags"><span>Hot</span><span>Creamy</span></div>
+                    </div>
+                </div>
+
+                <div class="menu-card reveal" data-category="beverages">
+                    <div class="card-img-wrap">
+                        <img src="images/coffee_hero.png" alt="Iced Mocha" loading="lazy">
+                        <span class="card-badge best-seller">Best Seller</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3>Iced Mocha</h3>
+                            <span class="card-price">₹120</span>
+                        </div>
+                        <p>Chilled chocolate espresso topped with whipped cream — irresistible.</p>
+                        <div class="card-tags"><span>Cold</span><span>Sweet</span></div>
+                    </div>
+                </div>
+
+                <div class="menu-card reveal" data-category="beverages">
+                    <div class="card-img-wrap">
+                        <img src="images/coffee_hero.png" alt="Masala Chai" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3>Masala Chai</h3>
+                            <span class="card-price">₹30</span>
+                        </div>
+                        <p>Authentic spiced tea brewed with ginger, cardamom & cinnamon.</p>
+                        <div class="card-tags"><span>Hot</span><span>Spiced</span></div>
+                    </div>
+                </div>
+
+                <!-- Snacks -->
+                <div class="menu-card reveal" data-category="snacks">
+                    <div class="card-img-wrap">
+                        <img src="images/food_spread.png" alt="Butter Croissant" loading="lazy">
+                        <span class="card-badge">Fresh</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3>Butter Croissant</h3>
+                            <span class="card-price">₹70</span>
+                        </div>
+                        <p>Flaky, golden layers of buttery pastry — baked fresh every morning.</p>
+                        <div class="card-tags"><span>Baked</span><span>Vegetarian</span></div>
+                    </div>
+                </div>
+
+                <div class="menu-card reveal" data-category="snacks">
+                    <div class="card-img-wrap">
+                        <img src="images/food_spread.png" alt="Paneer Puff" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3>Paneer Puff</h3>
+                            <span class="card-price">₹45</span>
+                        </div>
+                        <p>Crispy puff pastry stuffed with spiced paneer — campus favorite.</p>
+                        <div class="card-tags"><span>Spicy</span><span>Vegetarian</span></div>
+                    </div>
+                </div>
+
+                <div class="menu-card reveal" data-category="snacks">
+                    <div class="card-img-wrap">
+                        <img src="images/food_spread.png" alt="Veg Sandwich" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3>Grilled Veg Sandwich</h3>
+                            <span class="card-price">₹80</span>
+                        </div>
+                        <p>Loaded with fresh veggies, cheese & herbs on artisan bread.</p>
+                        <div class="card-tags"><span>Grilled</span><span>Healthy</span></div>
+                    </div>
+                </div>
+
+                <!-- Meals -->
+                <div class="menu-card reveal" data-category="meals">
+                    <div class="card-img-wrap">
+                        <img src="images/food_spread.png" alt="Veg Thali" loading="lazy">
+                        <span class="card-badge best-seller">Best Seller</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3>Veg Thali</h3>
+                            <span class="card-price">₹120</span>
+                        </div>
+                        <p>Complete meal with dal, sabzi, rice, roti, salad & dessert.</p>
+                        <div class="card-tags"><span>Full Meal</span><span>Vegetarian</span></div>
+                    </div>
+                </div>
+
+                <div class="menu-card reveal" data-category="meals">
+                    <div class="card-img-wrap">
+                        <img src="images/food_spread.png" alt="Chicken Biryani" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3>Chicken Biryani</h3>
+                            <span class="card-price">₹150</span>
+                        </div>
+                        <p>Aromatic basmati rice layered with tender chicken & warm spices.</p>
+                        <div class="card-tags"><span>Full Meal</span><span>Non-Veg</span></div>
+                    </div>
+                </div>
+
+                <div class="menu-card reveal" data-category="meals">
+                    <div class="card-img-wrap">
+                        <img src="images/food_spread.png" alt="Pasta Bowl" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3>Penne Arabiatta</h3>
+                            <span class="card-price">₹130</span>
+                        </div>
+                        <p>Al-dente penne in a zesty tomato-garlic sauce with fresh basil.</p>
+                        <div class="card-tags"><span>Italian</span><span>Vegetarian</span></div>
+                    </div>
+                </div>
+
+                <!-- Desserts -->
+                <div class="menu-card reveal" data-category="desserts">
+                    <div class="card-img-wrap">
+                        <img src="images/food_spread.png" alt="Chocolate Brownie" loading="lazy">
+                        <span class="card-badge">Popular</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3>Chocolate Brownie</h3>
+                            <span class="card-price">₹80</span>
+                        </div>
+                        <p>Dense, fudgy brownie with a molten center — pure chocolate bliss.</p>
+                        <div class="card-tags"><span>Sweet</span><span>Chocolate</span></div>
+                    </div>
+                </div>
+
+                <div class="menu-card reveal" data-category="desserts">
+                    <div class="card-img-wrap">
+                        <img src="images/food_spread.png" alt="Gulab Jamun" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3>Gulab Jamun</h3>
+                            <span class="card-price">₹50</span>
+                        </div>
+                        <p>Soft, syrup-soaked dumplings served warm — a campus dessert staple.</p>
+                        <div class="card-tags"><span>Sweet</span><span>Indian</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about-section" id="about">
+        <div class="container about-grid">
+            <div class="about-image reveal">
+                <img src="images/hero_banner.png" alt="Inside Cafe 14">
+                <div class="about-img-badge">
+                    <span class="badge-number">14</span>
+                    <span class="badge-text">Years of Flavor</span>
+                </div>
+            </div>
+            <div class="about-content reveal">
+                <span class="section-tag">Our Story</span>
+                <h2 class="section-title">More Than a <span class="text-accent">Canteen</span></h2>
+                <p>Cafe 14 started as a humble corner in the university canteen and evolved into the heart of campus life. Named after Building 14  where it all began — we've been fueling late-night study sessions, celebrating exam victories, and creating memories one cup at a time.</p>
+                <p>We source our beans locally, bake our pastries in-house every morning, and believe that great food shouldn't burn a hole in a student's pocket. Whether you need a quick chai between lectures or a full meal after a long lab, Cafe 14 has you covered.</p>
+                <div class="about-features">
+                    <div class="about-feature">
+                        <span class="feature-icon">🌿</span>
+                        <div>
+                            <h4>Fresh & Local</h4>
+                            <p>Locally sourced ingredients, baked fresh daily</p>
+                        </div>
+                    </div>
+                    <div class="about-feature">
+                        <span class="feature-icon">💰</span>
+                        <div>
+                            <h4>Student Friendly</h4>
+                            <p>Affordable prices designed for students</p>
+                        </div>
+                    </div>
+                    <div class="about-feature">
+                        <span class="feature-icon">📶</span>
+                        <div>
+                            <h4>Free Wi-Fi</h4>
+                            <p>High-speed internet for study sessions</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ SPECIALS ============ -->
+    <section class="section specials-section" id="specials">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Today's Specials</span>
+                <h2 class="section-title">Don't Miss <span class="text-accent">These</span></h2>
+                <p class="section-desc">Limited-time offers and daily combos curated just for you.</p>
+            </div>
+            <div class="specials-carousel reveal">
+                <div class="carousel-track" id="carouselTrack">
+                    <div class="special-card">
+                        <div class="special-icon">🌅</div>
+                        <span class="special-label">Weekday Special</span>
+                        <h3>Morning Kickstart Combo</h3>
+                        <p>Espresso + Butter Croissant + Fresh Juice</p>
+                        <div class="special-price">
+                            <span class="old-price">₹200</span>
+                            <span class="new-price">₹149</span>
+                        </div>
+                        <span class="special-time">Available 8AM – 11AM</span>
+                    </div>
+                    <div class="special-card">
+                        <div class="special-icon">📚</div>
+                        <span class="special-label">Study Night</span>
+                        <h3>Late Night Fuel Pack</h3>
+                        <p>Large Coffee + Sandwich + Brownie</p>
+                        <div class="special-price">
+                            <span class="old-price">₹270</span>
+                            <span class="new-price">₹199</span>
+                        </div>
+                        <span class="special-time">Available 8PM – 11PM</span>
+                    </div>
+                    <div class="special-card">
+                        <div class="special-icon">🎉</div>
+                        <span class="special-label">Weekend Brunch</span>
+                        <h3>Brunch Feast</h3>
+                        <p>Pasta + Cold Coffee + Gulab Jamun</p>
+                        <div class="special-price">
+                            <span class="old-price">₹310</span>
+                            <span class="new-price">₹229</span>
+                        </div>
+                        <span class="special-time">Sat & Sun, 10AM – 2PM</span>
+                    </div>
+                    <div class="special-card">
+                        <div class="special-icon">👥</div>
+                        <span class="special-label">Group Deal</span>
+                        <h3>Squad Meal (4 Pax)</h3>
+                        <p>4 Thalis + 4 Chai + 4 Gulab Jamun</p>
+                        <div class="special-price">
+                            <span class="old-price">₹800</span>
+                            <span class="new-price">₹599</span>
+                        </div>
+                        <span class="special-time">All Day, Every Day</span>
+                    </div>
+                </div>
+                <div class="carousel-controls">
+                    <button class="carousel-btn prev" id="carouselPrev" aria-label="Previous">‹</button>
+                    <div class="carousel-dots" id="carouselDots"></div>
+                    <button class="carousel-btn next" id="carouselNext" aria-label="Next">›</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="section testimonials-section" id="testimonials">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Student Reviews</span>
+                <h2 class="section-title">What They <span class="text-accent">Say</span></h2>
+                <p class="section-desc">Hear from the students who make Cafe 14 their second home.</p>
+            </div>
+            <div class="testimonials-grid reveal">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Cafe 14 is my go-to spot between classes. The Masala Chai here is unbeatable, and the vibes are perfect for quick study sessions."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AP</div>
+                        <div>
+                            <h4>Aditi Patel</h4>
+                            <span>B.Tech CSE, 3rd Year</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card featured">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"The Veg Thali is honestly better than most restaurants nearby, and at ₹120 it's a steal! Plus the free Wi-Fi makes it a perfect hangout."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">RS</div>
+                        <div>
+                            <h4>Rahul Sharma</h4>
+                            <span>M.Sc Physics, 1st Year</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"The Late Night Fuel Pack saved my entire exam season. Affordable, delicious, and the staff is super friendly. 10/10 recommend!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">NK</div>
+                        <div>
+                            <h4>Neha Kapoor</h4>
+                            <span>B.A English, 2nd Year</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact-section" id="contact">
+        <div class="container contact-grid">
+            <div class="contact-info reveal">
+                <span class="section-tag">Find Us</span>
+                <h2 class="section-title">Visit <span class="text-accent">Cafe 14</span></h2>
+                <p>Located right inside the university campus canteen — you can't miss us!</p>
+
+                <div class="info-cards">
+                    <div class="info-card">
+                        <span class="info-icon">📍</span>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Building 14, University Canteen<br>Main Campus Road</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <span class="info-icon">🕐</span>
+                        <div>
+                            <h4>Hours</h4>
+                            <p>Mon – Fri: 8:00 AM – 11:00 PM<br>Sat – Sun: 9:00 AM – 10:00 PM</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <span class="info-icon">📞</span>
+                        <div>
+                            <h4>Contact</h4>
+                            <p>+91 98765 43210<br>cafe14@university.edu</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form-wrap reveal">
+                <h3>Send us a Message</h3>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="formName" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="formEmail" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <select id="formSubject">
+                            <option value="" disabled selected>Select Subject</option>
+                            <option value="feedback">Feedback</option>
+                            <option value="catering">Catering Inquiry</option>
+                            <option value="collab">Collaboration / Events</option>
+                            <option value="complaint">Complaint</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="formMessage" rows="4" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full" id="formSubmit">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#home" class="nav-logo">
+                    <span class="logo-icon">☕</span>
+                    <span class="logo-text">Cafe <span class="logo-accent">14</span></span>
+                </a>
+                <p>Your cozy corner on campus. Great food, great vibes, even greater memories.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="Instagram">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5"/></svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Twitter">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Facebook">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#specials">Specials</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Categories</h4>
+                <ul>
+                    <li><a href="#menu">Beverages</a></li>
+                    <li><a href="#menu">Snacks</a></li>
+                    <li><a href="#menu">Meals</a></li>
+                    <li><a href="#menu">Desserts</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Campus</h4>
+                <ul>
+                    <li><a href="#">University Home</a></li>
+                    <li><a href="#">Student Portal</a></li>
+                    <li><a href="#">Event Calendar</a></li>
+                    <li><a href="#">Library</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Cafe 14 — University Canteen. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- ============ CHATBASE WIDGET ============ -->
+    <div class="chatbase-widget" id="chatbaseWidget">
+        <button class="chat-toggle" id="chatToggle" aria-label="Open Chat">
+            <span class="chat-icon">💬</span>
+            <span class="close-icon">✕</span>
+        </button>
+        <div class="chat-container" id="chatContainer">
+            <iframe
+                src="https://www.chatbase.co/chatbot-iframe/t4i0ztmcu7bxOHDeTF3bW"
+                width="100%"
+                style="height: 100%; min-height: 700px"
+                frameborder="0"
+                allow="microphone"
+            ></iframe>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
